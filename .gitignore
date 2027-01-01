@@ -1,0 +1,22 @@
+.DS_Store
+*.apkm
+*.apk
+*.so
+*.dex
+# Android build outputs
+build/
+.gradle/
+local.properties
+*.keystore
+*.jks
+.idea/
+*.iml
+
+.kotlin/
+
+# Release output
+dist/
+
+# Folia lyrics WebView frontend dependencies & build output
+folia-lyrics/node_modules/
+app/src/main/assets/folia-lyrics/
